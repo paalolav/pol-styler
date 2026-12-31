@@ -38,7 +38,12 @@
   },
   "overrides": {
     "@rushstack/heft": "1.2.17",
-    "fast-uri": "3.1.5"
+    "fast-uri": "3.1.9",
+    "semver": "7.8.6",
+    "@babel/core": { "semver": "^6.3.1" },
+    "@babel/helper-compilation-targets": { "semver": "^6.3.1" },
+    "eslint-plugin-react": { "semver": "^6.3.1" },
+    "node-exports-info": { "semver": "^6.3.1" }
   },
   "resolutions": {
     "@types/react": "17.0.45"
