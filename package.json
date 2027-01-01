@@ -38,7 +38,10 @@
   },
   "overrides": {
     "@rushstack/heft": "1.2.17",
-    "fast-uri": "3.1.5"
+    "fast-uri": "3.1.9",
+    "@rushstack/node-core-library": {
+      "semver": "7.8.6"
+    }
   },
   "resolutions": {
     "@types/react": "17.0.45"
